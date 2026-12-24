@@ -18,7 +18,7 @@ The paper is CC BY-NC-ND 4.0. The PDF is included unchanged for reference, with 
 ## Notes
 - The paper evaluates on public datasets (Netflix Prize, MovieLens-20M, MSD). It does not state that the model runs in Netflix production.
 - Items marked "Est." or "analysis" in the deck are the group's own reasoning, not from the paper.
-- AI-use: see the declaration in the guide PDF.
+- AI-use: see the declaration PDF.
 
 Group No.: 4
 Members: Aarti Panda (24MT7001), Anushka Singh (24MT7004), Pawani Pandey (24MT7031)
