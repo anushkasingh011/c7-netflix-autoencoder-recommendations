@@ -6,7 +6,7 @@ Deep Learning (MBTC3202) case-study presentation, Module 6 (Auto Encoders).
 ## Contents
 - `Deep_Learning_C7_Netflix_Autoencoder_RAIT.pptx` : the case-study slide deck (8 slides)
 - `references/Liang_et_al_2018_WWW.pdf` : the only primary source used
-- ai declaration doc
+- AI declaration doc
 
 ## Primary source
 D. Liang, R. G. Krishnan, M. D. Hoffman, T. Jebara. *Variational Autoencoders for Collaborative Filtering.* WWW 2018.
